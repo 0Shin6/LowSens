@@ -1,13 +1,31 @@
-.DS_store
+# macOS
 .DS_Store
+.DS_store
+
+# Python
 __pycache__/
 *.pyc
 .venv/
+
+# Base de données SQLite & volume Docker
+*.db
 *.db-wal
 *.db-shm
+data/
+
+# Node / Astro
 node_modules/
 site/node_modules/
 site/dist/
 site/.astro/
+
+# Secrets & environnement
 .env
+.env.*
 backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# Logs
+*.log
